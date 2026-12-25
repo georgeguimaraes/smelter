@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.1.7](https://github.com/georgeguimaraes/smelter/compare/v0.1.6...v0.1.7) (2026-12-25)
+
+
+### Miscellaneous
+
+* **deps:** bump amannn/action-semantic-pull-request ([#22](https://github.com/georgeguimaraes/smelter/issues/22)) ([82d46b3](https://github.com/georgeguimaraes/smelter/commit/82d46b35a94746b66f94f93bcaf21e1914f63ae3))
+* **deps:** bump georgeguimaraes/workflows/.github/workflows/on-release-published.yml ([#24](https://github.com/georgeguimaraes/smelter/issues/24)) ([e4bf7b0](https://github.com/georgeguimaraes/smelter/commit/e4bf7b0ff7347ad40ec70d0e145aa9bfc2eeb206))
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.3 ([#26](https://github.com/georgeguimaraes/smelter/issues/26)) ([7a94381](https://github.com/georgeguimaraes/smelter/commit/7a943811406e95f99051f59c6bb93c6ad6d888c3))
+* **deps:** Update dependencies ([2189568](https://github.com/georgeguimaraes/smelter/commit/21895682dbb40515c9d0cf512cf9d4540ed0c352))
+
 ## [0.1.6](https://github.com/georgeguimaraes/smelter/compare/v0.1.5...v0.1.6) (2026-11-25)
 
 
